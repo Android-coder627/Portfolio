@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Portfolio</string>
+    <string name="welcome">Harsh Gupta</string>
+    <string name="role">Android Developer</string>
+    <string name="get_started">View Profile</string>
+    <string name="about_title">About Me</string>
+    <string name="skills_title">Skills</string>
+    <string name="project_title">Projects</string>
+    <string name="contact_title">Contact</string>
+</resources>
